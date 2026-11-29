@@ -1,0 +1,41 @@
+﻿# Secrets et variables locales
+.env
+.env.*
+!.env.example
+
+# Environnement Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Fichiers médias et statiques générés
+media/
+staticfiles/
+
+# Bases de données locales
+*.sqlite3
+db.sqlite3
+
+# Sauvegardes
+*.dump
+*.bak
+*.backup
+sauvegardes/
+
+# Fichiers temporaires et journaux
+*.log
+*.tmp
+
+# Fichiers de configuration locaux
+.vscode/
+.idea/
+
+# Sauvegardes de configuration
+*.avant_render.py
+
+# Anciennes sauvegardes de code et de configuration
+*-sauvegarde*.py
+*.avant_*.py
+*.avant-*.py
