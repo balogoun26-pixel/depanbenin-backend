@@ -228,3 +228,23 @@ DEFAULT_FROM_EMAIL = "contact@depanbenin.com"
 # --------------------------------------------------
 
 DEFAULT_AUTO_FIELD = "django.db.models.BigAutoField"
+
+# --------------------------------------------------
+# STOCKAGE DES PHOTOS SUR SUPABASE
+# --------------------------------------------------
+
+SUPABASE_URL = os.getenv("SUPABASE_URL", "")
+SUPABASE_SERVICE_ROLE_KEY = os.getenv("SUPABASE_SERVICE_ROLE_KEY", "")
+SUPABASE_STORAGE_BUCKET = os.getenv(
+    "SUPABASE_STORAGE_BUCKET",
+    "artisans-photos",
+)
+
+STORAGES = {
+    "default": {
+        "BACKEND": "artisans.storage.SupabaseStorage",
+    },
+    "staticfiles": {
+        "BACKEND": "django.contrib.staticfiles.storage.StaticFilesStorage",
+    },
+}
